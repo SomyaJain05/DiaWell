@@ -31,12 +31,12 @@ DiaWell is a **C++-based diabetes wellness platform** designed to simulate a rea
 
 ## 🖥️ Screenshots
 
-![Admin Login](screenshots/Admin%20login.png)  
-![User Login](screenshots/user%20login.png)  
-![Login Dashboard](screenshots/login%20dashboard.png)  
-![Patient Dashboard](screenshots/Patient%20dashboard.png)  
-![Insulin Calculator](screenshots/Insulin%20Dosage%20calculator.png)  
-![Insulin Dosage Calculation](screenshots/Insulin%20dosage%20calculation.png)
+![Login Dashboard](https://github.com/SomyaJain05/DiaWell/blob/main/login%20dashboard.png)
+![Admin Login](https://github.com/SomyaJain05/DiaWell/blob/main/Admin%20login.png)  
+![User Login](https://github.com/SomyaJain05/DiaWell/blob/main/user%20login.png)  
+![Patient Dashboard](https://github.com/SomyaJain05/DiaWell/blob/main/Patient%20dashboard.png)
+![Insulin Calculator](https://github.com/SomyaJain05/DiaWell/blob/main/Insulin%20Dosage%20calculator.png)  
+![Insulin Dosage Calculation](https://github.com/SomyaJain05/DiaWell/blob/main/Insulin%20dosage%20calculation.png)
 
 ---
 
